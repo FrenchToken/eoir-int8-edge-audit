@@ -1,0 +1,808 @@
+{
+  "model_name": "B4_full",
+  "modality": "eoir",
+  "fp32_sha256": "e7a6645204d73a75026f481dfcee9418bb62a519d8a8e9eb05c11fc3dabecc7b",
+  "fp32_mb": 9.18,
+  "variants": {
+    "day32_minmax": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__day32_minmax.onnx",
+      "audit": {
+        "file": "B4_full__day32_minmax.onnx",
+        "bytes": 2875092,
+        "mb": 2.74,
+        "sha256": "f0fcceba17c8eb742478cb8607211dc6b34a3420ad8c27da09f4982c4ea1448d",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 46.49,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 50.829557,
+          "scale_mean": 0.00298786,
+          "scale_max": 1.091884
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6931,
+            "mAP50_95": 0.4658,
+            "AP_small": 0.2243,
+            "AP_medium": 0.5176,
+            "AP_large": 0.4376,
+            "per_class_AP50": {
+              "car": 0.9529,
+              "freight_car": 0.5411,
+              "truck": 0.5912,
+              "bus": 0.918,
+              "van": 0.4621
+            },
+            "n_preds": 43242,
+            "ms_per_img": 6.04
+          },
+          "pitch_dark": {
+            "mAP50": 0.6976,
+            "mAP50_95": 0.4716,
+            "AP_small": 0.2776,
+            "AP_medium": 0.505,
+            "AP_large": 0.5158,
+            "per_class_AP50": {
+              "car": 0.9463,
+              "freight_car": 0.5708,
+              "truck": 0.4606,
+              "bus": 0.9385,
+              "van": 0.572
+            },
+            "n_preds": 12032
+          },
+          "day": {
+            "mAP50": 0.698,
+            "mAP50_95": 0.4673,
+            "AP_small": 0.2171,
+            "AP_medium": 0.5282,
+            "AP_large": 0.3418,
+            "per_class_AP50": {
+              "car": 0.9571,
+              "freight_car": 0.4334,
+              "truck": 0.6837,
+              "bus": 0.9286,
+              "van": 0.4872
+            },
+            "n_preds": 16786
+          }
+        },
+        "operational_robustness_mAP50": 0.6954,
+        "clean_ms_per_img": 6.04
+      }
+    },
+    "day32_entropy": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__day32_entropy.onnx",
+      "audit": {
+        "file": "B4_full__day32_entropy.onnx",
+        "bytes": 2875092,
+        "mb": 2.74,
+        "sha256": "f0fcceba17c8eb742478cb8607211dc6b34a3420ad8c27da09f4982c4ea1448d",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 46.15,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 50.829557,
+          "scale_mean": 0.00298786,
+          "scale_max": 1.091884
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6931,
+            "mAP50_95": 0.4658,
+            "AP_small": 0.2243,
+            "AP_medium": 0.5176,
+            "AP_large": 0.4376,
+            "per_class_AP50": {
+              "car": 0.9529,
+              "freight_car": 0.5411,
+              "truck": 0.5912,
+              "bus": 0.918,
+              "van": 0.4621
+            },
+            "n_preds": 43242,
+            "ms_per_img": 6.03
+          },
+          "pitch_dark": {
+            "mAP50": 0.6976,
+            "mAP50_95": 0.4716,
+            "AP_small": 0.2776,
+            "AP_medium": 0.505,
+            "AP_large": 0.5158,
+            "per_class_AP50": {
+              "car": 0.9463,
+              "freight_car": 0.5708,
+              "truck": 0.4606,
+              "bus": 0.9385,
+              "van": 0.572
+            },
+            "n_preds": 12032
+          },
+          "day": {
+            "mAP50": 0.698,
+            "mAP50_95": 0.4673,
+            "AP_small": 0.2171,
+            "AP_medium": 0.5282,
+            "AP_large": 0.3418,
+            "per_class_AP50": {
+              "car": 0.9571,
+              "freight_car": 0.4334,
+              "truck": 0.6837,
+              "bus": 0.9286,
+              "van": 0.4872
+            },
+            "n_preds": 16786
+          }
+        },
+        "operational_robustness_mAP50": 0.6954,
+        "clean_ms_per_img": 6.03
+      }
+    },
+    "day32_percentile9995": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__day32_percentile9995.onnx",
+      "audit": {
+        "file": "B4_full__day32_percentile9995.onnx",
+        "bytes": 2875106,
+        "mb": 2.74,
+        "sha256": "60036225be2f325e4a95eff8bc1541a53062588d353592df01541f056a3ed152",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 46.56,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 47.220776,
+          "scale_mean": 0.00277573,
+          "scale_max": 0.906153
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6951,
+            "mAP50_95": 0.4682,
+            "AP_small": 0.2289,
+            "AP_medium": 0.5208,
+            "AP_large": 0.4385,
+            "per_class_AP50": {
+              "car": 0.9528,
+              "freight_car": 0.5441,
+              "truck": 0.596,
+              "bus": 0.9279,
+              "van": 0.4545
+            },
+            "n_preds": 43827,
+            "ms_per_img": 6.1
+          },
+          "pitch_dark": {
+            "mAP50": 0.6974,
+            "mAP50_95": 0.4752,
+            "AP_small": 0.2847,
+            "AP_medium": 0.5097,
+            "AP_large": 0.521,
+            "per_class_AP50": {
+              "car": 0.9461,
+              "freight_car": 0.5704,
+              "truck": 0.4569,
+              "bus": 0.9446,
+              "van": 0.5693
+            },
+            "n_preds": 12090
+          },
+          "day": {
+            "mAP50": 0.7032,
+            "mAP50_95": 0.4666,
+            "AP_small": 0.2282,
+            "AP_medium": 0.5289,
+            "AP_large": 0.329,
+            "per_class_AP50": {
+              "car": 0.9573,
+              "freight_car": 0.4437,
+              "truck": 0.689,
+              "bus": 0.9412,
+              "van": 0.4846
+            },
+            "n_preds": 17201
+          }
+        },
+        "operational_robustness_mAP50": 0.6963,
+        "clean_ms_per_img": 6.1
+      }
+    },
+    "strat32_minmax": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__strat32_minmax.onnx",
+      "audit": {
+        "file": "B4_full__strat32_minmax.onnx",
+        "bytes": 2875087,
+        "mb": 2.74,
+        "sha256": "e7b029ff6695686b864d2cfd9cae0fd88baab9a45eae82328581108fa1aa4940",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 47.61,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 49.645262,
+          "scale_mean": 0.00291825,
+          "scale_max": 0.960876
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6968,
+            "mAP50_95": 0.4694,
+            "AP_small": 0.23,
+            "AP_medium": 0.5209,
+            "AP_large": 0.4327,
+            "per_class_AP50": {
+              "car": 0.953,
+              "freight_car": 0.5507,
+              "truck": 0.6027,
+              "bus": 0.9214,
+              "van": 0.4563
+            },
+            "n_preds": 43216,
+            "ms_per_img": 6.14
+          },
+          "pitch_dark": {
+            "mAP50": 0.709,
+            "mAP50_95": 0.4796,
+            "AP_small": 0.2934,
+            "AP_medium": 0.5132,
+            "AP_large": 0.5124,
+            "per_class_AP50": {
+              "car": 0.9466,
+              "freight_car": 0.596,
+              "truck": 0.4654,
+              "bus": 0.9377,
+              "van": 0.5994
+            },
+            "n_preds": 11960
+          },
+          "day": {
+            "mAP50": 0.6964,
+            "mAP50_95": 0.4657,
+            "AP_small": 0.2125,
+            "AP_medium": 0.5265,
+            "AP_large": 0.3561,
+            "per_class_AP50": {
+              "car": 0.9509,
+              "freight_car": 0.4316,
+              "truck": 0.6938,
+              "bus": 0.9402,
+              "van": 0.4652
+            },
+            "n_preds": 16923
+          }
+        },
+        "operational_robustness_mAP50": 0.7029,
+        "clean_ms_per_img": 6.14
+      }
+    },
+    "strat32_entropy": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__strat32_entropy.onnx",
+      "audit": {
+        "file": "B4_full__strat32_entropy.onnx",
+        "bytes": 2875087,
+        "mb": 2.74,
+        "sha256": "e7b029ff6695686b864d2cfd9cae0fd88baab9a45eae82328581108fa1aa4940",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 46.22,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 49.645262,
+          "scale_mean": 0.00291825,
+          "scale_max": 0.960876
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6968,
+            "mAP50_95": 0.4694,
+            "AP_small": 0.23,
+            "AP_medium": 0.5209,
+            "AP_large": 0.4327,
+            "per_class_AP50": {
+              "car": 0.953,
+              "freight_car": 0.5507,
+              "truck": 0.6027,
+              "bus": 0.9214,
+              "van": 0.4563
+            },
+            "n_preds": 43216,
+            "ms_per_img": 6.12
+          },
+          "pitch_dark": {
+            "mAP50": 0.709,
+            "mAP50_95": 0.4796,
+            "AP_small": 0.2934,
+            "AP_medium": 0.5132,
+            "AP_large": 0.5124,
+            "per_class_AP50": {
+              "car": 0.9466,
+              "freight_car": 0.596,
+              "truck": 0.4654,
+              "bus": 0.9377,
+              "van": 0.5994
+            },
+            "n_preds": 11960
+          },
+          "day": {
+            "mAP50": 0.6964,
+            "mAP50_95": 0.4657,
+            "AP_small": 0.2125,
+            "AP_medium": 0.5265,
+            "AP_large": 0.3561,
+            "per_class_AP50": {
+              "car": 0.9509,
+              "freight_car": 0.4316,
+              "truck": 0.6938,
+              "bus": 0.9402,
+              "van": 0.4652
+            },
+            "n_preds": 16923
+          }
+        },
+        "operational_robustness_mAP50": 0.7029,
+        "clean_ms_per_img": 6.12
+      }
+    },
+    "strat32_percentile9995": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__strat32_percentile9995.onnx",
+      "audit": {
+        "file": "B4_full__strat32_percentile9995.onnx",
+        "bytes": 2875104,
+        "mb": 2.74,
+        "sha256": "d9a1fd85ab143c40828fc77c7f76183a1a307bc02dd5ebbdb38c3040af086df2",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 46.28,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 46.160854,
+          "scale_mean": 0.00271343,
+          "scale_max": 0.617999
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6985,
+            "mAP50_95": 0.4717,
+            "AP_small": 0.2335,
+            "AP_medium": 0.525,
+            "AP_large": 0.4292,
+            "per_class_AP50": {
+              "car": 0.9537,
+              "freight_car": 0.5538,
+              "truck": 0.6005,
+              "bus": 0.9232,
+              "van": 0.4611
+            },
+            "n_preds": 44435,
+            "ms_per_img": 6.08
+          },
+          "pitch_dark": {
+            "mAP50": 0.7033,
+            "mAP50_95": 0.4803,
+            "AP_small": 0.2905,
+            "AP_medium": 0.5148,
+            "AP_large": 0.5111,
+            "per_class_AP50": {
+              "car": 0.947,
+              "freight_car": 0.5884,
+              "truck": 0.462,
+              "bus": 0.9417,
+              "van": 0.5775
+            },
+            "n_preds": 12242
+          },
+          "day": {
+            "mAP50": 0.7051,
+            "mAP50_95": 0.4689,
+            "AP_small": 0.2274,
+            "AP_medium": 0.5311,
+            "AP_large": 0.2811,
+            "per_class_AP50": {
+              "car": 0.9583,
+              "freight_car": 0.4507,
+              "truck": 0.6941,
+              "bus": 0.9375,
+              "van": 0.4848
+            },
+            "n_preds": 17413
+          }
+        },
+        "operational_robustness_mAP50": 0.7009,
+        "clean_ms_per_img": 6.08
+      }
+    },
+    "day256_minmax": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__day256_minmax.onnx",
+      "audit": {
+        "file": "B4_full__day256_minmax.onnx",
+        "bytes": 2875096,
+        "mb": 2.74,
+        "sha256": "8b065cd8c9dec9acbb8c2711eebc4bdf04b09c16ab882314178e663175cf0934",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 45.83,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 54.946822,
+          "scale_mean": 0.00322989,
+          "scale_max": 1.745957
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6958,
+            "mAP50_95": 0.4695,
+            "AP_small": 0.2245,
+            "AP_medium": 0.5195,
+            "AP_large": 0.4564,
+            "per_class_AP50": {
+              "car": 0.947,
+              "freight_car": 0.5477,
+              "truck": 0.5981,
+              "bus": 0.9196,
+              "van": 0.4665
+            },
+            "n_preds": 45013,
+            "ms_per_img": 6.05
+          },
+          "pitch_dark": {
+            "mAP50": 0.7047,
+            "mAP50_95": 0.4773,
+            "AP_small": 0.2905,
+            "AP_medium": 0.5095,
+            "AP_large": 0.5181,
+            "per_class_AP50": {
+              "car": 0.9473,
+              "freight_car": 0.5888,
+              "truck": 0.4543,
+              "bus": 0.9407,
+              "van": 0.5926
+            },
+            "n_preds": 12311
+          },
+          "day": {
+            "mAP50": 0.7007,
+            "mAP50_95": 0.4722,
+            "AP_small": 0.2143,
+            "AP_medium": 0.5304,
+            "AP_large": 0.4026,
+            "per_class_AP50": {
+              "car": 0.9514,
+              "freight_car": 0.4307,
+              "truck": 0.6966,
+              "bus": 0.9329,
+              "van": 0.4919
+            },
+            "n_preds": 17653
+          }
+        },
+        "operational_robustness_mAP50": 0.7003,
+        "clean_ms_per_img": 6.05
+      }
+    },
+    "strat256_minmax": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__strat256_minmax.onnx",
+      "audit": {
+        "file": "B4_full__strat256_minmax.onnx",
+        "bytes": 2875096,
+        "mb": 2.74,
+        "sha256": "d44c7c7a8952416d95287da44f5de0ee5c8a5f1d02a19078c8984df7eee08cd8",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 46.76,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 55.084438,
+          "scale_mean": 0.00323798,
+          "scale_max": 2.360201
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6983,
+            "mAP50_95": 0.4702,
+            "AP_small": 0.2227,
+            "AP_medium": 0.5212,
+            "AP_large": 0.4426,
+            "per_class_AP50": {
+              "car": 0.9532,
+              "freight_car": 0.5539,
+              "truck": 0.5972,
+              "bus": 0.9196,
+              "van": 0.4677
+            },
+            "n_preds": 43146,
+            "ms_per_img": 6.05
+          },
+          "pitch_dark": {
+            "mAP50": 0.7057,
+            "mAP50_95": 0.4765,
+            "AP_small": 0.2821,
+            "AP_medium": 0.5111,
+            "AP_large": 0.5161,
+            "per_class_AP50": {
+              "car": 0.9476,
+              "freight_car": 0.5974,
+              "truck": 0.4586,
+              "bus": 0.9411,
+              "van": 0.5839
+            },
+            "n_preds": 11931
+          },
+          "day": {
+            "mAP50": 0.6987,
+            "mAP50_95": 0.4682,
+            "AP_small": 0.2082,
+            "AP_medium": 0.5279,
+            "AP_large": 0.3778,
+            "per_class_AP50": {
+              "car": 0.9514,
+              "freight_car": 0.432,
+              "truck": 0.6927,
+              "bus": 0.9385,
+              "van": 0.4791
+            },
+            "n_preds": 16836
+          }
+        },
+        "operational_robustness_mAP50": 0.702,
+        "clean_ms_per_img": 6.05
+      }
+    },
+    "bad_pertensor_sym_skew": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__bad_pertensor_sym_skew.onnx",
+      "audit": {
+        "file": "B4_full__bad_pertensor_sym_skew.onnx",
+        "bytes": 2762861,
+        "mb": 2.63,
+        "sha256": "1620c97666d6ea16e741a1793f42b6d00f7e6074b32f10c72f5f77dccf2f2b29",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 85.18,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 410,
+          "scale_sum": 20.385389,
+          "scale_mean": 0.04972046,
+          "scale_max": 0.519444
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.3178,
+            "mAP50_95": 0.1444,
+            "AP_small": 0.0341,
+            "AP_medium": 0.1652,
+            "AP_large": 0.1676,
+            "per_class_AP50": {
+              "car": 0.6375,
+              "freight_car": 0.1606,
+              "truck": 0.0725,
+              "bus": 0.5455,
+              "van": 0.1728
+            },
+            "n_preds": 69134,
+            "ms_per_img": 6.01
+          },
+          "pitch_dark": {
+            "mAP50": 0.3849,
+            "mAP50_95": 0.1727,
+            "AP_small": 0.0617,
+            "AP_medium": 0.1879,
+            "AP_large": 0.1974,
+            "per_class_AP50": {
+              "car": 0.6915,
+              "freight_car": 0.1902,
+              "truck": 0.0457,
+              "bus": 0.7183,
+              "van": 0.2788
+            },
+            "n_preds": 27652
+          },
+          "day": {
+            "mAP50": 0.1576,
+            "mAP50_95": 0.0708,
+            "AP_small": 0.0271,
+            "AP_medium": 0.083,
+            "AP_large": 0.0289,
+            "per_class_AP50": {
+              "car": 0.5254,
+              "freight_car": 0.0428,
+              "truck": 0.0582,
+              "bus": 0.1573,
+              "van": 0.0044
+            },
+            "n_preds": 15829
+          }
+        },
+        "operational_robustness_mAP50": 0.3514,
+        "clean_ms_per_img": 6.01
+      }
+    },
+    "selfrepair256_minmax": {
+      "onnx_path": "results/dv_full/int8_study/B4_full/B4_full__selfrepair256_minmax.onnx",
+      "audit": {
+        "file": "B4_full__selfrepair256_minmax.onnx",
+        "bytes": 2875090,
+        "mb": 2.74,
+        "sha256": "a8e07b793cd3ef059fe3d577112a41ab08a7dbc61e78e25390dbc6e9cf17474e",
+        "total_conv_matmul_gemm": 106,
+        "int8_conv_matmul_gemm": 106,
+        "qdq_coverage_pct": 100.0,
+        "quant_nodes": 206,
+        "dequant_nodes": 410,
+        "ort_cpu_bs1_ms": 45.81,
+        "scales": {
+          "n_scale_tensors": 410,
+          "n_scale_vals": 17012,
+          "scale_sum": 58.07671,
+          "scale_mean": 0.00341387,
+          "scale_max": 3.688687
+        }
+      },
+      "val_1469": {
+        "regimes": {
+          "clean": {
+            "mAP50": 0.6884,
+            "mAP50_95": 0.4634,
+            "AP_small": 0.2152,
+            "AP_medium": 0.5152,
+            "AP_large": 0.4511,
+            "per_class_AP50": {
+              "car": 0.9531,
+              "freight_car": 0.5318,
+              "truck": 0.5881,
+              "bus": 0.9176,
+              "van": 0.4516
+            },
+            "n_preds": 44343,
+            "ms_per_img": 6.29
+          },
+          "pitch_dark": {
+            "mAP50": 0.6906,
+            "mAP50_95": 0.4664,
+            "AP_small": 0.2754,
+            "AP_medium": 0.4995,
+            "AP_large": 0.5069,
+            "per_class_AP50": {
+              "car": 0.9467,
+              "freight_car": 0.5511,
+              "truck": 0.4404,
+              "bus": 0.9416,
+              "van": 0.5731
+            },
+            "n_preds": 12248
+          },
+          "day": {
+            "mAP50": 0.7015,
+            "mAP50_95": 0.4704,
+            "AP_small": 0.2088,
+            "AP_medium": 0.5317,
+            "AP_large": 0.4306,
+            "per_class_AP50": {
+              "car": 0.957,
+              "freight_car": 0.4482,
+              "truck": 0.6954,
+              "bus": 0.9286,
+              "van": 0.4785
+            },
+            "n_preds": 17264
+          }
+        },
+        "operational_robustness_mAP50": 0.6895,
+        "clean_ms_per_img": 6.29
+      },
+      "calib_note": "Top-256 unlabeled val_1469 frames ranked purely by FP32 != day256_minmax disagreement (0 labels used; test_8980 completely untouched)"
+    }
+  },
+  "fp32_val_1469": {
+    "regimes": {
+      "clean": {
+        "mAP50": 0.7013,
+        "mAP50_95": 0.4747,
+        "AP_small": 0.2369,
+        "AP_medium": 0.5253,
+        "AP_large": 0.4408,
+        "per_class_AP50": {
+          "car": 0.9543,
+          "freight_car": 0.5411,
+          "truck": 0.6062,
+          "bus": 0.9281,
+          "van": 0.4769
+        },
+        "n_preds": 44115,
+        "ms_per_img": 4.81
+      },
+      "pitch_dark": {
+        "mAP50": 0.7041,
+        "mAP50_95": 0.4777,
+        "AP_small": 0.2987,
+        "AP_medium": 0.5118,
+        "AP_large": 0.5144,
+        "per_class_AP50": {
+          "car": 0.9479,
+          "freight_car": 0.5704,
+          "truck": 0.4677,
+          "bus": 0.9495,
+          "van": 0.5851
+        },
+        "n_preds": 12173
+      },
+      "day": {
+        "mAP50": 0.7069,
+        "mAP50_95": 0.475,
+        "AP_small": 0.2265,
+        "AP_medium": 0.5349,
+        "AP_large": 0.3495,
+        "per_class_AP50": {
+          "car": 0.9591,
+          "freight_car": 0.4403,
+          "truck": 0.6938,
+          "bus": 0.942,
+          "van": 0.4995
+        },
+        "n_preds": 17302
+      }
+    },
+    "operational_robustness_mAP50": 0.7027,
+    "clean_ms_per_img": 4.81
+  },
+  "sha256_pairwise_checks": {
+    "day32_minmax_eq_day32_entropy": true,
+    "day32_minmax_eq_day32_percentile": false,
+    "strat32_minmax_eq_strat32_entropy": true,
+    "day256_minmax_eq_strat256_minmax": false,
+    "day256_minmax_eq_selfrepair256": false
+  }
+}

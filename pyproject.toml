@@ -1,0 +1,20 @@
+[project]
+name = "eoir-int8-edge-audit"
+version = "1.0.0"
+description = "Dual-camera EO+IR aerial ground-vehicle detection under Static INT8 quantization: gated fusion controls, SHA-256 export audit, and seasonal drift label-budget falsification."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=1.26",
+    "onnx>=1.16",
+    "onnxruntime>=1.19",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.0",
+    "pycocotools>=2.0.7",
+    "scipy>=1.13",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "ultralytics>=8.3",
+]
